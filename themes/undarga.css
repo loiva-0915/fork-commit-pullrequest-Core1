@@ -1,7 +1,12 @@
 html {
+    background-color: rgb(255, 200, 246) ;
 }
 
 body {
+    font-family: "inter-18pt", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.2;
 }
 
 ::selection {
@@ -20,21 +25,44 @@ select {
 }
 
 h1 {
+    font-family: 'Aston Script', sans-serif;
+    font-size: 35px;  
+    mix-blend-mode: multiply;
+    line-height: 1.5;
+    text-align: center;    
+    padding-left: 500px; 
+    padding-right: 500px; 
 }
 
 h1::first-letter {
 }
 
 time {
+color: purple;
 }
 
 p {
+    columns: 9;
+    column-gap: 30px;
+    padding-inline-start: 400px;
+    padding-inline-end: 400px;
+    text-align: center;
+    font-size: 14px;
 }
 
 ol {
+    columns: 2;
+    column-gap: 20px;
+    padding-left: 520px; 
+    padding-right: 520px; 
+    text-align: justify;
+    font-size: 11px;
+    font-weight: 00;
+    padding-bottom: 20px;
 }
 
 li {
+    
 }
 
 li:hover {
@@ -44,6 +72,9 @@ li::marker {
 }
 
 strong {
+    font-family: 'Aston Script', sans-serif;
+    font-size: 13px;
+    color: purple;
 }
 
 code {
